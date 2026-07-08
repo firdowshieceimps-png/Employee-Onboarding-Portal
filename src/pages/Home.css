@@ -1,0 +1,52 @@
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #739ff2, #42a5f5);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.hero button {
+  margin-top: 30px;
+  padding: 14px 35px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #0f62fe;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #003366;
+  color: white;
+}
+
+@media (max-width:768px){
+
+.hero h2{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}

@@ -1,0 +1,21 @@
+.page {
+  max-width: 900px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.page h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.page p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+}

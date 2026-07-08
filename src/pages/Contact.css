@@ -1,0 +1,23 @@
+.contact-page {
+  max-width: 700px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.contact-page h2 {
+  color: #003366;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.contact-item {
+  margin: 18px 0;
+  font-size: 18px;
+}
+
+.contact-item strong {
+  color: #0055aa;
+}
